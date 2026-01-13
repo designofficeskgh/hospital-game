@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+/* 病院用アプリのベースフォントとレイアウト設定 */
+:root {
+  font-family: 'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', Meiryo, sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  display: block; /* Viteの初期設定から変更 */
+  min-height: 100vh;
+  background-color: #f9fafb; /* gray-50 */
+}
+
+/* モバイルデバイスでの表示を最適化 */
+#root {
+  width: 100%;
+}
